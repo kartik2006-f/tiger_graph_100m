@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+google-genai>=0.1.2
+pyTigerGraph
+chromadb
+bert_score
+python-dotenv
+pandas
+datasets
